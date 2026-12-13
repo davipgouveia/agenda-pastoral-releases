@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.5",
+  "versionCode": 6,
+  "versionName": "1.0.6",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
-  "notas": "Versão nova do Agenda Pastoral! Agora o app percebe bem mais rápido quando tem atualização: ele confere ao abrir e ao voltar para a tela, então o aviso de versão nova chega em poucos minutos, sem esperar o dia seguinte. Se o senhor tocar em \"Depois\", o aviso continua voltando só no dia seguinte, sem incomodar."
+  "notas": "Versão nova do Agenda Pastoral! A atualização ficou mais rápida e agora o download continua mesmo se o senhor sair do app: aparece o progresso numa notificação e, quando terminar, ela avisa que está pronto para instalar. O PIN de bloqueio foi corrigido, com retorno claro ao criar e opção \"Esqueci meu PIN\" para redefinir com a senha do IPserv sem perder nada. E a tela ganhou movimentos suaves entre as abas e listas."
 }
