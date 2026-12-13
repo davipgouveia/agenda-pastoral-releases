@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.3",
+  "versionCode": 4,
+  "versionName": "1.0.4",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
-  "notas": "Agora o aplicativo avisa quando tem versão nova e atualiza por cima, sem precisar desinstalar. O ícone também foi corrigido."
+  "notas": "Versão nova do Agenda Pastoral! Agora o senhor pode criar os seus próprios tipos de atividade e desativar os que não usa, em Ajustes. Chegou também o Calendário, para ver as atividades de cada dia do mês, o relatório em Word, para editar antes de entregar, e o bloqueio do app com PIN e impressão digital, se quiser. O título e a hora de cada registro agora ficam guardados também no IPserv, junto com todo o resto."
 }
