@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.3",
+  "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
+  "notas": "Agora o aplicativo avisa quando tem versão nova e atualiza por cima, sem precisar desinstalar. O ícone também foi corrigido."
+}
