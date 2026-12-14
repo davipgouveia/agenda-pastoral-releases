@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.9",
+  "versionCode": 10,
+  "versionName": "1.0.10",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
-  "notas": "Versão nova do Agenda Pastoral! Agora dá para marcar compromissos futuros: na tela inicial, em \"Próximos compromissos\", o senhor marca uma visita, uma reunião ou um culto em outra igreja, e o celular avisa antes — na véspera às 19h e 1 hora antes. Depois do compromisso, um toque em \"Registrar\" abre o registro já preenchido para o senhor só conferir e confirmar. Os compromissos também aparecem no calendário, marcados com um anel. Aviso de aconselhamento nunca mostra o nome da pessoa."
+  "notas": "Versão nova do Agenda Pastoral! Agora dá para registrar falando: na tela inicial tem o botão \"Registrar falando\". O senhor fala, por exemplo, \"visita à D. Maria\" ou \"preguei ontem à noite\", o app mostra o que entendeu e preenche o registro para o senhor conferir antes de salvar — nada é gravado sem a sua confirmação, e nenhum áudio fica guardado. Se não gostar, é só desligar a chave \"Registro por voz\" nos Ajustes: o botão some e nada mais muda."
 }
