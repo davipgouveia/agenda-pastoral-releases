@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
+  "versionCode": 9,
+  "versionName": "1.0.9",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
-  "notas": "Versão nova do Agenda Pastoral! Agora o relatório tem gráficos: na aba Relatório, o senhor vê as atividades de cada mês nos últimos 12 meses em barras, com a comparação com o ano anterior e os tipos de atividade mais frequentes. Se quiser, esses gráficos entram também no PDF e no Word do relatório — é só deixar a chave \"Incluir gráficos\" ligada. Tudo calculado no próprio aparelho, funciona sem internet."
+  "notas": "Versão nova do Agenda Pastoral! Agora dá para marcar compromissos futuros: na tela inicial, em \"Próximos compromissos\", o senhor marca uma visita, uma reunião ou um culto em outra igreja, e o celular avisa antes — na véspera às 19h e 1 hora antes. Depois do compromisso, um toque em \"Registrar\" abre o registro já preenchido para o senhor só conferir e confirmar. Os compromissos também aparecem no calendário, marcados com um anel. Aviso de aconselhamento nunca mostra o nome da pessoa."
 }
