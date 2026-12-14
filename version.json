@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.10",
+  "versionCode": 11,
+  "versionName": "1.0.11",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
-  "notas": "Versão nova do Agenda Pastoral! Agora dá para registrar falando: na tela inicial tem o botão \"Registrar falando\". O senhor fala, por exemplo, \"visita à D. Maria\" ou \"preguei ontem à noite\", o app mostra o que entendeu e preenche o registro para o senhor conferir antes de salvar — nada é gravado sem a sua confirmação, e nenhum áudio fica guardado. Se não gostar, é só desligar a chave \"Registro por voz\" nos Ajustes: o botão some e nada mais muda."
+  "notas": "Versão nova do Agenda Pastoral! Os compromissos futuros agora podem aparecer também no Google Agenda, num calendário separado chamado \"Agenda Pastoral\", sem misturar com a agenda pessoal. Aconselhamento vai só como \"Atendimento pastoral\", sem nome. Para ligar, é em Ajustes, na seção Google Agenda — assim que a configuração do Google estiver pronta."
 }
