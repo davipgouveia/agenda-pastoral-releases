@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.13",
+  "versionCode": 15,
+  "versionName": "1.0.15",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
   "notas": "Versão nova do Agenda Pastoral. A função de registrar falando foi retirada do aplicativo. Todo o restante continua igual: seus registros, compromissos, lembretes e ajustes seguem do mesmo jeito."
 }
