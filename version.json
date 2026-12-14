@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.11",
+  "versionCode": 12,
+  "versionName": "1.0.12",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
-  "notas": "Versão nova do Agenda Pastoral! Os compromissos futuros agora podem aparecer também no Google Agenda, num calendário separado chamado \"Agenda Pastoral\", sem misturar com a agenda pessoal. Aconselhamento vai só como \"Atendimento pastoral\", sem nome. Para ligar, é em Ajustes, na seção Google Agenda — assim que a configuração do Google estiver pronta."
+  "notas": "Versão nova do Agenda Pastoral, mais leve! O aplicativo ficou menor, então a atualização baixa mais rápido e a instalação demora menos. Nada muda no uso: seus registros, compromissos e ajustes continuam do mesmo jeito."
 }
