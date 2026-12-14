@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.7",
+  "versionCode": 8,
+  "versionName": "1.0.8",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
-  "notas": "Versão nova do Agenda Pastoral! A atualização ficou mais rápida e agora o download continua mesmo se o senhor sair do app: aparece o progresso numa notificação e, quando terminar, ela avisa que está pronto para instalar. O PIN de bloqueio foi corrigido, com retorno claro ao criar e opção \"Esqueci meu PIN\" para redefinir com a senha do IPserv sem perder nada. A observação sigilosa de aconselhamento ficou mais protegida: não aparece na Área Pastoral web e, no app, só abre com biometria ou PIN na hora. E a tela ganhou movimentos suaves entre as abas e listas."
+  "notas": "Versão nova do Agenda Pastoral! Agora o relatório tem gráficos: na aba Relatório, o senhor vê as atividades de cada mês nos últimos 12 meses em barras, com a comparação com o ano anterior e os tipos de atividade mais frequentes. Se quiser, esses gráficos entram também no PDF e no Word do relatório — é só deixar a chave \"Incluir gráficos\" ligada. Tudo calculado no próprio aparelho, funciona sem internet."
 }
