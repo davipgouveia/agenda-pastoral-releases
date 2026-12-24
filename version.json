@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.20",
+  "versionCode": 21,
+  "versionName": "1.0.21",
   "url": "https://raw.githubusercontent.com/davipgouveia/agenda-pastoral-releases/main/agenda-pastoral.apk",
   "notas": "Versão nova do Agenda Pastoral: agora o pastor pode convidar uma secretária para ajudar na agenda (Ajustes > Secretária da Agenda). Ela aceita com a conta dela, ajuda pelo app e pelo IPserv com acesso a tudo, menos as observações sigilosas de aconselhamento. Tudo o que ela fizer aparece em \"Atividade da secretária\" e pode ser revertido. Também traz o ícone novo só com o AIPs no fundo azul, a tela de abertura com o logo sendo desenhado e o layout ajustado para tablet. Seus registros, compromissos, lembretes e ajustes seguem do mesmo jeito."
 }
